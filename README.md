@@ -19,7 +19,7 @@ This project implements a **3-to-8 Decoder** using **Verilog HDL**. The design c
 ## 📂 Project Structure
 
 ```
-04_Decoder_Verilog
+02_Decoder_Verilog
 │
 ├── decoder.v
 ├── decoder_tb.v
